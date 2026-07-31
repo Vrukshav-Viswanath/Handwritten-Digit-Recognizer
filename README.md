@@ -4,7 +4,7 @@ A feedforward neural network trained on the MNIST dataset to classify handwritte
 
 ## Overview
 
-- **Architecture:** Fully connected (dense) neural network — no convolutional layers
+- **Architecture:** Fully connected (dense) neural network with no convolutional layers
   - Flatten → Dense(256, ReLU) → Dense(128, ReLU) → Dense(64, ReLU) → Dense(10, softmax)
 - **Dataset:** [MNIST](https://keras.io/api/datasets/mnist/) (60,000 training images, 10,000 test images)
 - **Framework:** TensorFlow / Keras
