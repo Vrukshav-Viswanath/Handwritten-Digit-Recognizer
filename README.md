@@ -55,7 +55,7 @@ This opens Jupyter in your browser. From there, open `Handwritten_Digit_Recogniz
    - Build, compile, and train the model (5 epochs)
    - Evaluate on the test set
    - Run inference on a sample digit image (`sample_digit.png`, included in this repo)
-   - If the dataset doesn't download as expected, use the guide provided in the MNIST documentation (linked above).  
+   - If you encounter issues loading the dataset, refer to the MNIST documentation linked above for instructions. 
 
 3. To test your own image, replace `sample_digit.png` with your own file (or update `img_path` in the last cell). Images should be a single handwritten digit, ideally on a plain background — the notebook handles grayscale conversion, inversion, and resizing automatically.
 
